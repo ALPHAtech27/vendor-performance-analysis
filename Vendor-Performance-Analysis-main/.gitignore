@@ -1,0 +1,7 @@
+data/
+*.csv
+*.db
+inventory_db.db
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
