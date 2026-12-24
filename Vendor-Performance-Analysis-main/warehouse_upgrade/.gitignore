@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+output/
+demo_data/
+*.db
+ssis/*.dtsx
